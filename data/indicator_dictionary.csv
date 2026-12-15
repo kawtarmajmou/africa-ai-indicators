@@ -1,0 +1,21 @@
+id,family,source,indicator,unit,why_selected
+1,Connectivity,ITU,Individuals using the Internet,% of population,Core access measure and denominator for digital-policy comparison
+2,Connectivity,ITU,Active mobile-broadband subscriptions,per 100 inhabitants,Real mobile data uptake; Africa's main access route
+3,Connectivity,ITU,Mobile-cellular subscriptions,per 100 inhabitants,Basic reach and SIM penetration baseline
+4,Connectivity,ITU,Price of mobile data-and-voice low-consumption basket,% of GNI per capita,Affordability; access without affordability is not inclusion
+5,AI readiness,IMF AI Preparedness Index,AI Preparedness Index overall score,index score 0-1,Headline readiness ranking
+6,AI readiness,IMF AI Preparedness Index,Digital infrastructure pillar,index score 0-1,Separates infrastructure gaps from policy gaps
+7,AI readiness,IMF AI Preparedness Index,Human capital and labour-market policies pillar,index score 0-1,Skills readiness relevant to youth employment
+8,AI readiness,IMF AI Preparedness Index,Innovation and economic integration pillar,index score 0-1,Ecosystem strength beyond government action
+9,Uses and work,ILO generative AI exposure index,Share of employment exposed to generative AI total,% of employment,Overall labour-market exposure headline
+10,Uses and work,ILO generative AI exposure index,Share of employment with augmentation potential,% of employment,Opportunity side: jobs AI can support
+11,Uses and work,ILO generative AI exposure index,Share of employment with automation potential,% of employment,Risk side: jobs AI may displace
+12,Uses and work,ILO generative AI exposure index,Exposure by sex female and male,% of employment,Gender dimension; only if published at country level
+13,Research,OpenAlex,AI-related publications latest year,count,Absolute research output
+14,Research,OpenAlex,AI-related publications per million inhabitants,count per million,Fair comparison between large and small countries
+15,Research,OpenAlex,Share of AI publications with at least one author affiliated in the country,%,Domestic research presence versus purely external authorship
+16,Research,OpenAlex,Share of AI publications with international co-authors,%,Integration into global research networks
+17,Governance,Global Index on Responsible AI,Overall score,index score,Headline responsible-AI governance ranking
+18,Governance,Global Index on Responsible AI,Responsible-AI governance dimension score,index score,Institutional depth behind the headline
+19,Governance,Global Index on Responsible AI,National AI strategy adopted,yes/no + year,Concrete policy milestone easy to verify and update
+20,Governance,Global Index on Responsible AI,Data-protection law in force,yes/no + year,Legal foundation for trustworthy AI deployment

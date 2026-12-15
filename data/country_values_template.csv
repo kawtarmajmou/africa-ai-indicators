@@ -1,0 +1,2 @@
+country,iso3,indicator_id,value,year,source_download_date,coverage_status,notes
+Example Country,EXA,1,,2024,,not covered,Replace with source value or keep not covered
